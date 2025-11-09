@@ -1,0 +1,44 @@
+@use "../variables"
+@use "../mixins"
+
+#information
+  @include mixins.center
+  flex-direction: column
+  background-color: variables.$secondary-background-color
+  padding: 1em
+  margin-bottom: 2em
+  text-align: left
+  width: 80%
+  border-radius: variables.$card-border-radius
+
+  .info-card
+    @include mixins.center
+    justify-content: start
+    gap: 1em
+    padding-bottom: .8em
+    margin-bottom: .8em
+    border-bottom: 1px solid #444
+    width: 100%
+
+    h3
+      color: variables.$secondary-text-color
+      font-size: .8em
+      margin-bottom: .5em
+
+    p 
+      color: variables.$primary-text-color
+      font-weight: bold
+
+    svg
+      background-color: variables.$background-color
+      padding: .4em
+      width: 2em
+      height: 2em
+      border-radius: variables.$card-border-radius
+    
+    #phone-icon
+      color: #e93b81
+    #email-icon
+      color: #6ab5b9
+    #pin-icon
+      color: #c17ceb

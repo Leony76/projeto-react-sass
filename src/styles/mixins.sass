@@ -1,0 +1,21 @@
+@use 'variables'
+
+@mixin center
+  display: flex
+  justify-content: center
+  align-items: center
+
+@mixin btn
+  color: variables.$primary-text-color
+  background-image: variables.$gradient
+  text-decoration: none
+  border-radius: 3em
+  padding: 1em 1.2em
+
+@mixin gradient-border
+  content: ""
+  background-image: variables.$gradient
+  height: 3px
+  width: 30% 
+  margin-left: .5em
+  
